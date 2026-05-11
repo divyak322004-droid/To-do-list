@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Cambria,  sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Gradient background */
+  background: linear-gradient(135deg, #3a0ca3, #7209b7);
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.input-box {
+  display: flex;
+  background: #f1f1f1;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  padding: 12px;
+  flex: 1;
+  background: transparent;
+}
+
+.input-box button {
+  background: #ff7a00;
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid orange;
+  position: relative;
+  cursor: pointer;
+}
+
+.circle.checked::after {
+  content: "✔";
+  font-size: 12px;
+  color: orange;
+  position: absolute;
+  top: -2px;
+  left: 2px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete {
+  cursor: pointer;
+  color: gray;
+}
